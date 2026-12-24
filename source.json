@@ -3,7 +3,7 @@
   "identifier": "com.essaddam.motsmeles.source",
   "subtitle": "Source officielle de Mots Mêlés pour iPhone et iPad.",
   "description": "Installez et mettez à jour Mots Mêlés (jeu de mots mêlés en français, 100 % hors ligne) directement sur votre iPhone et votre iPad via AltStore Classic ou SideStore.",
-  "iconURL": "https://essaddam.github.io/mots-mele-releases/v1.0.0/icon-512.png",
+  "iconURL": "https://essaddam.github.io/mots-mele-releases/v1.1.0/icon-512.png",
   "website": "https://essaddam.github.io/mots-mele-releases/",
   "tintColor": "#2563EB",
   "nsfw": false,
@@ -16,8 +16,8 @@
       "bundleIdentifier": "com.essaddam.motsmeles",
       "developerName": "Nicolas Essaddam",
       "subtitle": "Jeu de mots mêlés en français, hors ligne, pour iPhone et iPad.",
-      "localizedDescription": "Un jeu de mots mêlés en français conçu pour iPhone et iPad, 100 % hors ligne, sans publicité ni suivi.\n\n• Partie aléatoire : 4 niveaux (Facile 8×8, Moyen 11×11, Difficile 14×14, Expert 16×16) et 40 thèmes, plus le « Grand mélange ».\n• Défi du jour : la même grille quotidienne pour tout le monde, avec série à entretenir.\n• Packs thématiques : 40 thèmes de 12 niveaux chacun.\n• Atelier : créez vos propres grilles avec aperçu en direct, code de partage (MM1-…) et export en image ou en PDF.\n• Confort et accessibilité : 4 thèmes visuels (Papier, Obsidienne, Sépia, Océan), 3 polices dont OpenDyslexic et Atkinson Hyperlegible, contraste renforcé, motifs pour daltonisme, mode gaucher, mode Zen et minuteur optionnel.",
-      "iconURL": "https://essaddam.github.io/mots-mele-releases/v1.0.0/icon-512.png",
+      "localizedDescription": "Un jeu de mots mêlés en français conçu pour iPhone et iPad, 100 % hors ligne, sans publicité ni suivi.\n\n• Partie aléatoire & Mode Extrême : 5 niveaux (Facile 8×8, Moyen 11×11, Difficile 14×14, Expert 16×16, Extrême 20×20) et grille entièrement paramétrable (taille 6×6 à 24×24, nombre de mots, plage min–max et 1 à 8 polices mélangées), avec 40 thèmes et le « Grand mélange ».\n• Zoom & panoramique fluides : pincement à deux doigts, mode Naviguer et barre de zoom dédiée pour les grandes grilles jusqu'à 24×24.\n• Défi du jour : la même grille quotidienne pour tout le monde, avec série à entretenir.\n• Packs thématiques : 40 thèmes de 12 niveaux chacun.\n• Atelier : créez vos propres grilles jusqu'à 24×24 avec mélange de polices, aperçu en direct, code de partage (MM2-…, rétrocompatible MM1-…) et export en image ou en PDF.\n• Confort et accessibilité : 4 thèmes visuels (Papier, Obsidienne, Sépia, Océan), 8 polices SIL OFL locales dont OpenDyslexic et Atkinson Hyperlegible, contraste renforcé, motifs pour daltonisme, mode gaucher, mode Zen et minuteur optionnel.",
+      "iconURL": "https://essaddam.github.io/mots-mele-releases/v1.1.0/icon-512.png",
       "tintColor": "#2563EB",
       "category": "games",
       "screenshots": {
@@ -63,6 +63,16 @@
       },
       "versions": [
         {
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-24T16:05:32Z",
+          "localizedDescription": "Nouveautés de la version 1.1.0 :\n• Mode Extrême (20×20, 24 à 30 mots, 8 directions, 6 polices par défaut).\n• Grille paramétrable : taille de 6×6 à 24×24, nombre de mots ajustable, plage de niveau min–max et mélange de 1 à 8 polices OFL locales.\n• Zoom et panoramique fluides sur les grandes grilles (pincement, barre de zoom et mode navigation).\n• Atelier étendu jusqu'à 24×24 avec mélange de polices et codes de partage MM2 (rétrocompatibles MM1).",
+          "downloadURL": "https://github.com/essaddam/mots-mele-releases/releases/download/v1.1.0/Mots-Meles-1.1.0-ios-adhoc.ipa",
+          "size": 10278094,
+          "sha256": "c524f5ebb4a95ac498403555c2d057f7e24c94414f21a6695699bd57911989a9",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-12-24T09:09:26Z",
@@ -84,6 +94,16 @@
     }
   ],
   "news": [
+    {
+      "identifier": "mots-meles-v1.1.0-b2",
+      "title": "Mots Mêlés 1.1.0 — Mode Extrême & grille paramétrable",
+      "caption": "Mode Extrême 20×20, grilles 6×6 à 24×24, 8 polices OFL locales, zoom tactile et partage MM2.",
+      "date": "2026-12-24T16:05:32Z",
+      "tintColor": "#2563EB",
+      "notify": false,
+      "url": "https://essaddam.github.io/mots-mele-releases/",
+      "appID": "com.essaddam.motsmeles"
+    },
     {
       "identifier": "mots-meles-v1.0.0",
       "title": "Mots Mêlés 1.0.0 est disponible",
