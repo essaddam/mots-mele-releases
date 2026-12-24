@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mots Mêlés — Installation v1.0.0</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #F7F6F2;
+      color: #1A1A18;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      box-sizing: border-box;
+    }
+    main {
+      width: 100%;
+      max-width: 440px;
+      background: #FFFFFF;
+      border: 1px solid #E5E2D9;
+      border-radius: 24px;
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.08);
+    }
+    img {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+    }
+    h1 { margin: 16px 0 4px; font-size: 26px; }
+    .meta { margin: 0 0 20px; color: #5C5B55; font-size: 14px; }
+    .actions { display: flex; flex-direction: column; gap: 10px; }
+    a.btn {
+      display: block;
+      padding: 15px 20px;
+      border-radius: 14px;
+      background: #2563EB;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 16px;
+      text-decoration: none;
+    }
+    a.btn.secondary {
+      background: #F1EFE8;
+      color: #1A1A18;
+      border: 1px solid #E2DFD5;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 16px;
+    }
+    a.btn:active { opacity: 0.86; }
+    .hint {
+      margin: 10px 0 4px;
+      font-size: 13px;
+      line-height: 1.45;
+      color: #5C5B55;
+    }
+    .other-title {
+      margin: 20px 0 10px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #7C7A72;
+    }
+    .links {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      font-size: 13px;
+    }
+    .links a { color: #2563EB; text-decoration: none; }
+    .note {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #E5E2D9;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #5C5B55;
+      text-align: left;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      word-break: break-all;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0E0F12; color: #F5F4EF; }
+      main { background: #181A20; border-color: #2A2D36; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4); }
+      .meta, .hint, .note { color: #A0A4B0; }
+      .other-title { color: #8B90A0; }
+      a.btn.secondary { background: #232630; color: #F5F4EF; border-color: #323644; }
+      .links a { color: #60A5FA; }
+      .note { border-top-color: #2A2D36; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="v1.0.0/icon-512.png" alt="Icône Mots Mêlés">
+    <h1>Mots Mêlés</h1>
+    <p class="meta" id="subtitle">Version 1.0.0 (build 1) · iOS, Android &amp; macOS</p>
+
+    <div class="actions" id="primary-actions"></div>
+    <p class="hint" id="platform-hint"></p>
+
+    <div class="other-title" id="other-title">Autres plateformes</div>
+    <div class="actions" id="other-actions"></div>
+
+    <div class="links">
+      <a href="v1.0.0/manifest.plist">manifest.plist</a>
+      <a href="https://github.com/essaddam/mots-mele-releases/releases/tag/v1.0.0">Release GitHub v1.0.0</a>
+      <a href="https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256</a>
+    </div>
+
+    <div class="note">
+      <strong>Mises à jour automatiques intégrées</strong> : les nouvelles versions sont vérifiées directement depuis ce dépôt (OTA sur iOS/Android/macOS, mise à jour binaire sur Android APK et macOS).<br><br>
+      Identifiant : <code>com.essaddam.motsmeles</code><br>
+      iOS Ad Hoc (9,7 Mo) : <code>c48da2d4462efb3d51aadd12431509fb024f2a130ea9eb62c17bad9671c2a265</code><br>
+      Android APK (23 Mo) : <code>eeeaeb3acad83188f03ccc2a011e887c98c831f24170fb46343413c731f7600c</code><br>
+      macOS DMG (23 Mo) : <code>1876e718e25a82a2aca5305396bb8e047542c686d7b44ac17ab32a1bce36cbe8</code>
+    </div>
+  </main>
+  <script>
+    (function () {
+      const ITEMS = {
+        ios: {
+          label: "Installer sur iPhone / iPad (OTA)",
+          href: "itms-services://?action=download-manifest&url=https://essaddam.github.io/mots-mele-releases/v1.0.0/manifest.plist",
+          hint: "Ouvrez cette page dans Safari sur un appareil autorisé par le profil Ad Hoc, touchez le bouton puis confirmez la fenêtre système iOS."
+        },
+        android: {
+          label: "Télécharger pour Android (APK · 23 Mo)",
+          href: "https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-android.apk",
+          hint: "Téléchargez puis ouvrez l'APK signé release sur votre téléphone ou tablette Android (autorisez l'installation depuis le navigateur si demandé)."
+        },
+        macos: {
+          label: "Télécharger pour macOS (DMG universel · 23 Mo)",
+          href: "https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-macos-universal.dmg",
+          hint: "Signé Developer ID, notarisé par Apple et compatible Apple Silicon & Intel. Ouvrez le DMG puis glissez Mots Mêlés dans Applications."
+        }
+      };
+
+      const ua = navigator.userAgent || "";
+      const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      const isAndroid = /Android/i.test(ua);
+      const isMac = !isIOS && /Macintosh|Mac OS X/i.test(ua);
+      const detected = isIOS ? "ios" : isAndroid ? "android" : isMac ? "macos" : null;
+
+      const primary = document.getElementById("primary-actions");
+      const other = document.getElementById("other-actions");
+      const hint = document.getElementById("platform-hint");
+      const otherTitle = document.getElementById("other-title");
+
+      function makeLink(item, isPrimary) {
+        const a = document.createElement("a");
+        a.className = isPrimary ? "btn" : "btn secondary";
+        a.href = item.href;
+        a.textContent = item.label;
+        return a;
+      }
+
+      if (detected) {
+        primary.appendChild(makeLink(ITEMS[detected], true));
+        hint.textContent = ITEMS[detected].hint;
+        for (const key of ["ios", "android", "macos"]) {
+          if (key !== detected) other.appendChild(makeLink(ITEMS[key], false));
+        }
+      } else {
+        otherTitle.style.display = "none";
+        hint.textContent = "Choisissez la version adaptée à votre appareil.";
+        for (const key of ["ios", "android", "macos"]) {
+          primary.appendChild(makeLink(ITEMS[key], key === "ios"));
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
