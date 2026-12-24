@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Mots Mêlés — Télécharger &amp; installer (iOS, Android, macOS)</title>
-  <meta name="description" content="Téléchargez et installez Mots Mêlés v1.0.0 sur iPhone, iPad (AltStore Classic, SideStore, AltStore PAL UE, OTA), Android (APK) et macOS (DMG notarisé).">
+  <meta name="description" content="Téléchargez et installez Mots Mêlés v1.0.0 sur iPhone, iPad (AltStore Classic, SideStore, AltStore PAL UE, OTA), Android (Google Play &amp; APK) et macOS (DMG notarisé).">
   <link rel="icon" type="image/png" href="v1.0.0/icon-512.png">
   <link rel="apple-touch-icon" href="v1.0.0/icon-512.png">
   <style>
@@ -555,13 +555,40 @@
 
     <!-- ===================== Android ===================== -->
     <section class="panel" id="panel-android" role="tabpanel" aria-labelledby="tab-android">
+      <!-- 1. Google Play (Test interne -> Google Play Store) -->
       <article class="card featured">
         <div class="card-head">
-          <h2 class="card-title">Installation directe sur Android (APK)</h2>
-          <span class="badge green">Disponible maintenant · 23 Mo</span>
+          <h2 class="card-title">1. Google Play (Test &amp; Play Store)</h2>
+          <span class="badge green">Test interne actif · v1.0.0</span>
         </div>
         <p class="card-desc">
-          Paquet APK officiel signé pour tous les téléphones et tablettes Android (ARM64 + ARMv7), avec vérification intégrée des mises à jour.
+          Installation officielle via <strong>Google Play</strong> (bundle signé <code>.aab</code>) avec mises à jour automatiques.
+        </p>
+        <ol class="steps">
+          <li><strong>Rejoignez d’abord le test interne</strong> avec votre compte Google invité en touchant le premier bouton ci-dessous, puis acceptez l’invitation.</li>
+          <li><strong>Ouvrez ensuite le Google Play Store</strong> via le second bouton pour télécharger et installer <strong>Mots Mêlés</strong>.</li>
+        </ol>
+        <div class="cta-group">
+          <a class="btn teal" href="https://play.google.com/apps/internaltest/4700263348999433587" target="_blank" rel="noopener">
+            1. Rejoindre le test Google Play
+          </a>
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.essaddam.motsmeles" target="_blank" rel="noopener">
+            2. Ouvrir sur le Google Play Store
+          </a>
+        </div>
+        <div class="callout">
+          <strong>Accès testeurs :</strong> le lien Google Play Store est actif dès l’acceptation du test interne (réservé aux comptes invités), puis ouvrira au public après validation du test fermé (12 testeurs pendant 14 jours). Sans invitation, utilisez l’APK signé ci-dessous.
+        </div>
+      </article>
+
+      <!-- 2. Installation directe APK (hors store) -->
+      <article class="card">
+        <div class="card-head">
+          <h2 class="card-title">2. Installation directe sur Android (APK)</h2>
+          <span class="badge green">Disponible pour tous · 23 Mo</span>
+        </div>
+        <p class="card-desc">
+          Paquet APK officiel signé pour tous les téléphones et tablettes Android (ARM64 + ARMv7), installable sans compte Google Play, avec vérification intégrée des mises à jour.
         </p>
         <ol class="steps">
           <li>Touchez le bouton ci-dessous pour télécharger <strong>Mots-Meles-1.0.0-android.apk</strong>.</li>
@@ -569,7 +596,7 @@
           <li>Si Android le demande, autorisez l’installation depuis votre navigateur puis confirmez <strong>Installer</strong>.</li>
         </ol>
         <div class="cta-group">
-          <a class="btn primary" href="https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-android.apk">
+          <a class="btn secondary" href="https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-android.apk">
             Télécharger l’APK universel (23 Mo)
           </a>
         </div>
@@ -577,7 +604,8 @@
           <div>
             <strong>Autres variantes Android :</strong>
             <a href="https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-android-aarch64.apk">APK ARM64 (appareils récents)</a> ·
-            <a href="https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-android-arm.apk">APK ARMv7 (anciens appareils)</a>
+            <a href="https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-android-arm.apk">APK ARMv7 (anciens appareils)</a> ·
+            <a href="https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-android.aab">Bundle AAB (44 Mo)</a>
           </div>
         </div>
       </article>
@@ -625,9 +653,10 @@
         <summary>Détails techniques, mises à jour &amp; empreintes SHA-256</summary>
         <div class="tech-body">
           <strong>Mises à jour intégrées</strong> : Mots Mêlés vérifie les mises à jour directement depuis ce dépôt (paquets OTA signés sur iOS/Android/macOS, source AltStore sur iPhone/iPad, et mise à jour binaire sur Android/macOS).<br><br>
-          Bundle ID : <code>com.essaddam.motsmeles</code> · Apple ID / marketplaceID : <code>6851658772</code><br>
+          Bundle ID : <code>com.essaddam.motsmeles</code> · Apple ID / marketplaceID : <code>6851658772</code> · Google Play App ID : <code>4973266962394533750</code><br>
           Source AltStore Classic : <code>https://essaddam.github.io/mots-mele-releases/source.json</code><br>
           iOS IPA (9,7 Mo) : <code>c48da2d4462efb3d51aadd12431509fb024f2a130ea9eb62c17bad9671c2a265</code><br>
+          Android AAB (44 Mo) : <code>564d0e200482948a5632952bfd06209bbdb4c0645ceb6269918a0a8399c10a07</code><br>
           Android APK (23 Mo) : <code>eeeaeb3acad83188f03ccc2a011e887c98c831f24170fb46343413c731f7600c</code><br>
           macOS DMG (23 Mo) : <code>1876e718e25a82a2aca5305396bb8e047542c686d7b44ac17ab32a1bce36cbe8</code>
         </div>

@@ -3,9 +3,12 @@
 Ce dépôt public héberge uniquement les paquets binaires signés, la source AltStore (`source.json`), les manifestes OTA (`manifest.plist`, `latest.json`) et la page d'installation de **Mots Mêlés** (le code source reste privé).
 
 - **Page d'installation adaptative (iOS / Android / macOS)** : https://essaddam.github.io/mots-mele-releases/
+- **Android — Google Play (1. Rejoindre le test interne `v1.0.0`)** : https://play.google.com/apps/internaltest/4700263348999433587
+- **Android — Google Play (2. Ouvrir sur le Google Play Store)** : https://play.google.com/store/apps/details?id=com.essaddam.motsmeles *(accessible dès l'inscription au test interne, puis publiquement après validation du test fermé)*
+- **Android — APK signé hors store (`v1.0.0`)** : https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-android.apk
+- **Android — Bundle AAB signé (`v1.0.0`)** : https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-android.aab
 - **Source AltStore (Classic / SideStore)** : https://essaddam.github.io/mots-mele-releases/source.json
-- **Lien direct AltStore** : `altstore://source?url=https://essaddam.github.io/mots-mele-releases/source.json`
+- **Lien direct AltStore Classic** : `altstore-classic://source?url=https://essaddam.github.io/mots-mele-releases/source.json`
 - **Manifeste OTA iOS `v1.0.0`** : https://essaddam.github.io/mots-mele-releases/v1.0.0/manifest.plist
 - **Lien direct Safari iOS (Ad Hoc)** : `itms-services://?action=download-manifest&url=https://essaddam.github.io/mots-mele-releases/v1.0.0/manifest.plist`
-- **APK Android signé (`v1.0.0`)** : https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-android.apk
 - **DMG macOS universel notarisé (`v1.0.0`)** : https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/Mots-Meles-1.0.0-macos-universal.dmg
