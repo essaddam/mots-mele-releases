@@ -11,7 +11,7 @@
       min-height: 100svh;
       display: grid;
       place-items: center;
-      padding: 24px;
+      padding: max(24px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
       background: #F7F6F2;
       color: #1A1A18;
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
@@ -19,13 +19,14 @@
     }
     main {
       width: 100%;
-      max-width: 440px;
+      max-width: 460px;
       background: #FFFFFF;
       border: 1px solid #E5E2D9;
       border-radius: 24px;
       padding: 28px 24px;
       text-align: center;
       box-shadow: 0 18px 44px rgba(0, 0, 0, 0.08);
+      box-sizing: border-box;
     }
     img {
       width: 96px;
@@ -36,15 +37,26 @@
     h1 { margin: 16px 0 4px; font-size: 26px; }
     .meta { margin: 0 0 20px; color: #5C5B55; font-size: 14px; }
     .actions { display: flex; flex-direction: column; gap: 10px; }
-    a.btn {
+    a.btn, button.btn {
       display: block;
-      padding: 15px 20px;
+      width: 100%;
+      min-height: 48px;
+      padding: 14px 20px;
+      border: none;
       border-radius: 14px;
       background: #2563EB;
       color: #FFFFFF;
+      font: inherit;
       font-weight: 700;
       font-size: 16px;
+      line-height: 1.25;
       text-decoration: none;
+      cursor: pointer;
+      box-sizing: border-box;
+    }
+    a.btn.altstore {
+      background: #0F766E;
+      color: #FFFFFF;
     }
     a.btn.secondary {
       background: #F1EFE8;
@@ -52,9 +64,10 @@
       border: 1px solid #E2DFD5;
       font-weight: 600;
       font-size: 14px;
+      min-height: 44px;
       padding: 12px 16px;
     }
-    a.btn:active { opacity: 0.86; }
+    a.btn:active, button.btn:active { opacity: 0.86; }
     .hint {
       margin: 10px 0 4px;
       font-size: 13px;
@@ -69,6 +82,93 @@
       text-transform: uppercase;
       color: #7C7A72;
     }
+    .altstore-box {
+      margin-top: 20px;
+      padding: 16px;
+      border-radius: 16px;
+      background: #F7F6F2;
+      border: 1px solid #E5E2D9;
+      text-align: left;
+    }
+    .altstore-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .altstore-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1A1A18;
+    }
+    .altstore-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #CCFBF1;
+      color: #0F766E;
+    }
+    .altstore-desc {
+      margin: 0 0 12px;
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: #5C5B55;
+    }
+    .altstore-cta {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .altstore-cta a.btn {
+      flex: 1;
+      min-height: 44px;
+      padding: 11px 14px;
+      font-size: 14px;
+      text-align: center;
+    }
+    .copy-row {
+      display: flex;
+      gap: 8px;
+      align-items: stretch;
+    }
+    .copy-url {
+      flex: 1;
+      min-width: 0;
+      padding: 10px 11px;
+      border-radius: 10px;
+      border: 1px solid #D6D2C6;
+      background: #FFFFFF;
+      color: #1A1A18;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      box-sizing: border-box;
+    }
+    .copy-btn {
+      flex: 0 0 auto;
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: 10px;
+      border: 1px solid #D6D2C6;
+      background: #FFFFFF;
+      color: #1A1A18;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .copy-btn.copied {
+      background: #0C7A53;
+      border-color: #0C7A53;
+      color: #FFFFFF;
+    }
+    .altstore-sub {
+      margin: 8px 0 0;
+      font-size: 11.5px;
+      color: #6B6962;
+    }
+    .altstore-sub a { color: #0F766E; text-decoration: none; font-weight: 600; }
     .links {
       margin-top: 16px;
       display: flex;
@@ -95,9 +195,16 @@
     @media (prefers-color-scheme: dark) {
       body { background: #0E0F12; color: #F5F4EF; }
       main { background: #181A20; border-color: #2A2D36; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4); }
-      .meta, .hint, .note { color: #A0A4B0; }
+      .meta, .hint, .note, .altstore-desc, .altstore-sub { color: #A0A4B0; }
       .other-title { color: #8B90A0; }
+      a.btn.altstore { background: #0D9488; color: #FFFFFF; }
       a.btn.secondary { background: #232630; color: #F5F4EF; border-color: #323644; }
+      .altstore-box { background: #12141A; border-color: #2A2D36; }
+      .altstore-title { color: #F5F4EF; }
+      .altstore-badge { background: #134E4A; color: #5EEAD4; }
+      .copy-url, .copy-btn { background: #181A20; border-color: #323644; color: #F5F4EF; }
+      .copy-btn.copied { background: #059669; border-color: #059669; color: #FFFFFF; }
+      .altstore-sub a { color: #5EEAD4; }
       .links a { color: #60A5FA; }
       .note { border-top-color: #2A2D36; }
     }
@@ -112,30 +219,63 @@
     <div class="actions" id="primary-actions"></div>
     <p class="hint" id="platform-hint"></p>
 
+    <section class="altstore-box" aria-label="Source AltStore">
+      <div class="altstore-head">
+        <span class="altstore-title">Source AltStore (iPhone &amp; iPad)</span>
+        <span class="altstore-badge">iOS 15+</span>
+      </div>
+      <p class="altstore-desc">
+        Ajoutez la source officielle dans AltStore Classic ou SideStore pour installer et mettre à jour Mots Mêlés sur n'importe quel iPhone ou iPad (sans profil Ad Hoc).
+      </p>
+      <div class="altstore-cta">
+        <a class="btn altstore" href="altstore://source?url=https://essaddam.github.io/mots-mele-releases/source.json">
+          Ajouter dans AltStore
+        </a>
+      </div>
+      <div class="copy-row">
+        <input
+          class="copy-url"
+          id="altstore-url"
+          type="text"
+          readonly
+          aria-label="URL de la source AltStore"
+          value="https://essaddam.github.io/mots-mele-releases/source.json"
+        >
+        <button class="copy-btn" id="copy-altstore-btn" type="button">Copier</button>
+      </div>
+      <p class="altstore-sub">
+        Ou dans <a href="sidestore://source?url=https://essaddam.github.io/mots-mele-releases/source.json">SideStore</a> ·
+        <a href="source.json">Voir source.json</a>
+      </p>
+    </section>
+
     <div class="other-title" id="other-title">Autres plateformes</div>
     <div class="actions" id="other-actions"></div>
 
     <div class="links">
+      <a href="source.json">source.json (AltStore)</a>
       <a href="v1.0.0/manifest.plist">manifest.plist</a>
       <a href="https://github.com/essaddam/mots-mele-releases/releases/tag/v1.0.0">Release GitHub v1.0.0</a>
       <a href="https://github.com/essaddam/mots-mele-releases/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256</a>
     </div>
 
     <div class="note">
-      <strong>Mises à jour automatiques intégrées</strong> : les nouvelles versions sont vérifiées directement depuis ce dépôt (OTA sur iOS/Android/macOS, mise à jour binaire sur Android APK et macOS).<br><br>
+      <strong>Mises à jour automatiques intégrées</strong> : les nouvelles versions sont vérifiées directement depuis ce dépôt (OTA sur iOS/Android/macOS, source AltStore sur iPhone/iPad, mise à jour binaire sur Android APK et macOS).<br><br>
       Identifiant : <code>com.essaddam.motsmeles</code><br>
-      iOS Ad Hoc (9,7 Mo) : <code>c48da2d4462efb3d51aadd12431509fb024f2a130ea9eb62c17bad9671c2a265</code><br>
+      Source AltStore : <code>https://essaddam.github.io/mots-mele-releases/source.json</code><br>
+      iOS IPA (9,7 Mo) : <code>c48da2d4462efb3d51aadd12431509fb024f2a130ea9eb62c17bad9671c2a265</code><br>
       Android APK (23 Mo) : <code>eeeaeb3acad83188f03ccc2a011e887c98c831f24170fb46343413c731f7600c</code><br>
       macOS DMG (23 Mo) : <code>1876e718e25a82a2aca5305396bb8e047542c686d7b44ac17ab32a1bce36cbe8</code>
     </div>
   </main>
   <script>
     (function () {
+      const ALTSTORE_SOURCE_URL = "https://essaddam.github.io/mots-mele-releases/source.json";
       const ITEMS = {
         ios: {
-          label: "Installer sur iPhone / iPad (OTA)",
+          label: "Installer sur iPhone / iPad (OTA Ad Hoc)",
           href: "itms-services://?action=download-manifest&url=https://essaddam.github.io/mots-mele-releases/v1.0.0/manifest.plist",
-          hint: "Ouvrez cette page dans Safari sur un appareil autorisé par le profil Ad Hoc, touchez le bouton puis confirmez la fenêtre système iOS."
+          hint: "Utilisez la source AltStore ci-dessous pour installer sur tout iPhone ou iPad, ou touchez le bouton OTA dans Safari sur un appareil autorisé par le profil Ad Hoc."
         },
         android: {
           label: "Télécharger pour Android (APK · 23 Mo)",
@@ -181,6 +321,40 @@
           primary.appendChild(makeLink(ITEMS[key], key === "ios"));
         }
       }
+
+      const urlInput = document.getElementById("altstore-url");
+      const copyBtn = document.getElementById("copy-altstore-btn");
+      let resetTimer = null;
+
+      function markCopied() {
+        copyBtn.textContent = "Copié ✓";
+        copyBtn.classList.add("copied");
+        if (resetTimer) clearTimeout(resetTimer);
+        resetTimer = setTimeout(function () {
+          copyBtn.textContent = "Copier";
+          copyBtn.classList.remove("copied");
+        }, 2000);
+      }
+
+      urlInput.addEventListener("click", function () {
+        urlInput.select();
+      });
+
+      copyBtn.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(ALTSTORE_SOURCE_URL).then(markCopied).catch(function () {
+            urlInput.focus();
+            urlInput.select();
+            document.execCommand("copy");
+            markCopied();
+          });
+        } else {
+          urlInput.focus();
+          urlInput.select();
+          document.execCommand("copy");
+          markCopied();
+        }
+      });
     })();
   </script>
 </body>
