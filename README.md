@@ -13,8 +13,10 @@ Ce dépôt public héberge uniquement les paquets binaires signés, la source Al
 - **Lien direct Safari iOS (Ad Hoc)** : `itms-services://?action=download-manifest&url=https://essaddam.github.io/mots-mele-releases/v1.1.0/manifest.plist`
 - **DMG macOS universel notarisé (`v1.1.0`)** : https://github.com/essaddam/mots-mele-releases/releases/download/v1.1.0/Mots-Meles-1.1.0-macos-universal.dmg
 
-## Pré-release bêta (`v1.2.0-beta.2` — Tour par tour, Équipes, Chrono+ & Mode TV)
+## Pré-release bêta (`v1.2.0-beta.3` — AirPlay 2, Chromecast & UI TV 100 % Rust pur)
 
-- **Pré-release GitHub** : https://github.com/essaddam/mots-mele-releases/releases/tag/v1.2.0-beta.2
-- **Android — APK bêta ARM64 (`14 Mo`, clé debug/test)** : https://essaddam.github.io/mots-mele-releases/v1.2.0-beta.2/Mots-Meles-1.2.0-beta.2-android-aarch64.apk
-- **Empreintes SHA-256 (`v1.2.0-beta.2`)** : https://essaddam.github.io/mots-mele-releases/v1.2.0-beta.2/SHA256SUMS.txt
+- **Pré-release GitHub** : https://github.com/essaddam/mots-mele-releases/releases/tag/v1.2.0-beta.3
+- **Android — APK bêta ARM64 (`15 Mo`, clé debug/test)** : https://essaddam.github.io/mots-mele-releases/v1.2.0-beta.3/Mots-Meles-1.2.0-beta.3-android-aarch64.apk
+- **Empreintes SHA-256 (`v1.2.0-beta.3`)** : https://essaddam.github.io/mots-mele-releases/v1.2.0-beta.3/SHA256SUMS.txt
+- **Bêta précédente (`v1.2.0-beta.2`)** : https://github.com/essaddam/mots-mele-releases/releases/tag/v1.2.0-beta.2
+
