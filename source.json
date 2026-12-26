@@ -3,7 +3,7 @@
   "identifier": "com.essaddam.motsmeles.source",
   "subtitle": "Source officielle de Mots Mêlés pour iPhone et iPad.",
   "description": "Installez et mettez à jour Mots Mêlés (jeu de mots mêlés en français, 100 % hors ligne) directement sur votre iPhone et votre iPad via AltStore Classic ou SideStore.",
-  "iconURL": "https://essaddam.github.io/mots-mele-releases/v1.1.0/icon-512.png",
+  "iconURL": "https://essaddam.github.io/mots-mele-releases/v1.2.0/icon-512.png",
   "website": "https://essaddam.github.io/mots-mele-releases/",
   "tintColor": "#2563EB",
   "nsfw": false,
@@ -17,7 +17,7 @@
       "developerName": "Nicolas Essaddam",
       "subtitle": "Jeu de mots mêlés en français, hors ligne, pour iPhone et iPad.",
       "localizedDescription": "Un jeu de mots mêlés en français conçu pour iPhone et iPad, 100 % hors ligne, sans publicité ni suivi.\n\n• Partie aléatoire & Mode Extrême : 5 niveaux (Facile 8×8, Moyen 11×11, Difficile 14×14, Expert 16×16, Extrême 20×20) et grille entièrement paramétrable (taille 6×6 à 24×24, nombre de mots, plage min–max et 1 à 8 polices mélangées), avec 40 thèmes et le « Grand mélange ».\n• Zoom & panoramique fluides : pincement à deux doigts, mode Naviguer et barre de zoom dédiée pour les grandes grilles jusqu'à 24×24.\n• Défi du jour : la même grille quotidienne pour tout le monde, avec série à entretenir.\n• Packs thématiques : 40 thèmes de 12 niveaux chacun.\n• Atelier : créez vos propres grilles jusqu'à 24×24 avec mélange de polices, aperçu en direct, code de partage (MM2-…, rétrocompatible MM1-…) et export en image ou en PDF.\n• Confort et accessibilité : 4 thèmes visuels (Papier, Obsidienne, Sépia, Océan), 8 polices SIL OFL locales dont OpenDyslexic et Atkinson Hyperlegible, contraste renforcé, motifs pour daltonisme, mode gaucher, mode Zen et minuteur optionnel.",
-      "iconURL": "https://essaddam.github.io/mots-mele-releases/v1.1.0/icon-512.png",
+      "iconURL": "https://essaddam.github.io/mots-mele-releases/v1.2.0/icon-512.png",
       "tintColor": "#2563EB",
       "category": "games",
       "screenshots": {
@@ -63,6 +63,16 @@
       },
       "versions": [
         {
+          "version": "1.2.0",
+          "buildVersion": "7",
+          "date": "2026-12-26T13:59:46Z",
+          "localizedDescription": "Jouez en solo ou en équipes au tour par tour avec Chrono+, projetez la partie sur Apple TV ou Chromecast et relevez le défi des mots mystères. Le nouvel onglet Multi regroupe les modes à plusieurs, et l’affichage s’adapte mieux aux petits écrans.",
+          "downloadURL": "https://github.com/essaddam/mots-mele-releases/releases/download/v1.2.0/Mots-Meles-1.2.0-ios-adhoc.ipa",
+          "size": 12412314,
+          "sha256": "84a371224972f969f1d4f10cdc3d44244784f47775f1e76be7fe7e94c3eb8c07",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.1.0",
           "buildVersion": "2",
           "date": "2026-12-24T16:05:32Z",
@@ -88,12 +98,24 @@
           "keychain-access-groups"
         ],
         "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "L'application utilise une balise Bluetooth basse consommation pour découvrir la partie locale à proximité.",
+          "NSLocalNetworkUsageDescription": "Les téléphones et téléviseurs du même Wi-Fi peuvent rejoindre la partie locale de Mots Mêlés. Rien ne sort de votre réseau.",
           "NSPhotoLibraryAddUsageDescription": "Pour enregistrer vos grilles exportées dans vos photos."
         }
       }
     }
   ],
   "news": [
+    {
+      "identifier": "mots-meles-v1.2.0-b7",
+      "title": "Mots Mêlés 1.2.0 est disponible",
+      "caption": "Nouvelle mise à jour 1.2.0 pour iPhone et iPad.",
+      "date": "2026-12-26T13:59:46Z",
+      "tintColor": "#2563EB",
+      "notify": false,
+      "url": "https://essaddam.github.io/mots-mele-releases/",
+      "appID": "com.essaddam.motsmeles"
+    },
     {
       "identifier": "mots-meles-v1.1.0-b2",
       "title": "Mots Mêlés 1.1.0 — Mode Extrême & grille paramétrable",
